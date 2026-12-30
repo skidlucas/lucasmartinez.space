@@ -80,7 +80,10 @@ export const translations = defineTranslations({
 			"personal envelope budget, heavily inspired by actual budget and compatible with its import/export. adds lots of small features and personal preferences. single-user: everyone deploys their own instance on their own cloudflare account.",
 		"projects.cockpit.title": "cockpit",
 		"projects.cockpit.description":
-			"personal dashboard built on executor that follows each merge request from merge to production: pipelines, QA, releases. also starts code reviews and QA runs done by AI agents. replaces my daily tour of browser tabs.",
+			"native mac app that follows each merge request from merge to production: pipelines, QA, releases. also starts code reviews and QA runs done by AI agents. the interface is written in blood, the engine runs on executor. replaces my daily tour of browser tabs.",
+		"projects.awaken.title": "awaken",
+		"projects.awaken.description":
+			"keeps a mac or a windows pc awake for as long as i choose, to keep agents running. a small native app, written in blood.",
 		"projects.re7.title": "re7",
 		"projects.re7.description":
 			"recipe manager for the household. all my own recipes in one place, in the same format. fully vibe coded, purely to scratch a personal itch.",
@@ -109,14 +112,14 @@ export const translations = defineTranslations({
 		"now.work.title": "work",
 		"now.work.content": "building new features at graneet",
 		"now.learning.title": "learning",
-		"now.learning.content": "Effect, and effect/ui",
+		"now.learning.content": "Effect, effect/ui, and blood",
 		"now.stack.title": "stack",
 		"now.stack.content": "typescript, react, nestjs, postgresql",
 		"now.reading.title": "reading",
 		"now.reading.content": "a lot of comic books, slam dunk",
 		"now.projects.title": "side projects",
 		"now.projects.content":
-			"mainly grove, and moving my other apps from react to effect/ui",
+			"grove, and small native apps in blood: awaken, cockpit, and trying to find other use cases",
 		"now.personal.title": "personal",
 		"now.personal.content": "playing gta 6",
 		"now.inspired.title": "inspired by",
@@ -179,7 +182,10 @@ export const translations = defineTranslations({
 			"budget par enveloppes perso, très inspiré d'actual budget et compatible avec son import/export. ajoute plein de petites fonctionnalités et de préférences perso. mono-utilisateur : chacun déploie sa propre instance sur son propre compte cloudflare.",
 		"projects.cockpit.title": "cockpit",
 		"projects.cockpit.description":
-			"tableau de bord perso, fait avec executor, qui suit chaque merge request, du merge à la mise en prod : pipelines, QA, déploiements. lance aussi des reviews et des QA faites par des agents IA. remplace ma tournée quotidienne des onglets.",
+			"app mac native qui suit chaque merge request, du merge à la mise en prod\u00a0: pipelines, QA, déploiements. lance aussi des reviews et des QA faites par des agents IA. l'interface est écrite en blood, le moteur tourne sur executor. remplace ma tournée quotidienne des onglets.",
+		"projects.awaken.title": "awaken",
+		"projects.awaken.description":
+			"garde un mac ou un pc windows éveillé aussi longtemps que je veux, pour laisser tourner des agents. une petite app native, écrite en blood.",
 		"projects.re7.title": "re7",
 		"projects.re7.description":
 			"gestion de recettes pour le foyer. toutes mes recettes au même endroit, avec le même format. entièrement vibecodé, uniquement pour un besoin perso.",
@@ -191,7 +197,7 @@ export const translations = defineTranslations({
 			"projet pour partager des fichiers, des snippets, etc. surtout un projet d'apprentissage et un prétexte pour apprendre Effect.",
 		"projects.bara.title": "bara",
 		"projects.bara.description":
-			"système de gestion de patientèle et de facturation. créé pour ma compagne, principalement un projet pédagogique pour explorer des techno",
+			"système de gestion de patientèle et de facturation. créé pour ma compagne, principalement un projet pédagogique pour explorer des technos.",
 
 		"contact.title": "contact",
 		"contact.intro": "n'hésitez pas à me contacter.",

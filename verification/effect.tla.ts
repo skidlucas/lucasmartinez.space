@@ -1,4 +1,4 @@
-// Model of runEffect, runAll and runFiber in src/scripts/effectRun.ts: the project cards (7, as in
+// Model of runEffect, runAll and runFiber in src/scripts/effectRun.ts: the project cards (8, as in
 // the `projects` list of src/data/profile.ts) run as fibers on CONCURRENCY workers, one card fails
 // twice before it succeeds (plan), and esc or the stop button can interrupt at any point (stop).
 // Change it along with those functions, and CARDS with the number of projects.
@@ -9,17 +9,17 @@
 
 type FiberState = "pending" | "running" | "failure" | "retrying" | "success" | "interrupted";
 type Stage = "typing" | "running" | "interrupting" | "linger" | "fading" | "done";
-type Card = 0 | 1 | 2 | 3 | 4 | 5 | 6;
+type Card = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7;
 
-const CARDS = 7;
+const CARDS = 8;
 const CONCURRENCY = 3;
 
 let reduced!: boolean; // prefers-reduced-motion, either value
 let flaky!: Card; // plan(): the card that fails MAX_RETRIES - 1 = 2 times, any of them
 
-let fx: FiberState[] = ["pending", "pending", "pending", "pending", "pending", "pending", "pending"];
-let attempt = [0, 0, 0, 0, 0, 0, 0];
-let isFinal = [false, false, false, false, false, false, false];
+let fx: FiberState[] = ["pending", "pending", "pending", "pending", "pending", "pending", "pending", "pending"];
+let attempt = [0, 0, 0, 0, 0, 0, 0, 0];
+let isFinal = [false, false, false, false, false, false, false, false];
 let next = 0; // head of runAll's queue
 let workers = 0; // workers still in their loop
 let root: "pending" | "running" | "success" | "interrupted" = "pending";

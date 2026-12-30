@@ -178,7 +178,7 @@ const projects = [
 		tags: [
 			"effect",
 			"typescript",
-			"tanstack start",
+			"effect/ui",
 			"cloudflare workers",
 			"d1",
 		],
@@ -190,10 +190,19 @@ const projects = [
 	},
 	{
 		id: "cockpit",
-		tags: ["typescript", "react", "tailwind", "sqlite", "executor", "mcp"],
+		tags: ["blood", "macos", "typescript", "sqlite", "executor", "mcp"],
 		copy: {
 			title: "projects.cockpit.title",
 			description: "projects.cockpit.description",
+		},
+	},
+	{
+		id: "awaken",
+		tags: ["blood", "macos", "windows"],
+		link: "https://github.com/skidlucas/awaken",
+		copy: {
+			title: "projects.awaken.title",
+			description: "projects.awaken.description",
 		},
 	},
 	{
